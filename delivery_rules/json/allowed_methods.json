@@ -1,0 +1,17 @@
+{
+    "name": "Allowed methods",
+    "children": [
+        "#include:post.json"
+    ],
+    "behaviors": [
+        {
+            "name": "allHttpInCacheHierarchy",
+            "options": {
+                "enabled": true
+            }
+        }
+    ],
+    "criteria": [],
+    "criteriaMustSatisfy": "all",
+    "comments": "Allow the use of HTTP methods. Consider enabling additional methods under a path match for increased origin security."
+}

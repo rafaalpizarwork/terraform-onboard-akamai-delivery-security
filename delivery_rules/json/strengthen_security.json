@@ -1,0 +1,12 @@
+{
+    "name": "Strengthen security",
+    "children": [
+        "#include:allowed_methods.json",
+        "#include:obfuscate_debug_info.json",
+        "#include:obfuscate_backend_info.json"
+    ],
+    "behaviors": [],
+    "criteria": [],
+    "criteriaMustSatisfy": "all",
+    "comments": "Control the settings that minimize the information your website shares with clients and malicious entities to reduce your exposure to threats."
+}

@@ -15,7 +15,5 @@ module "property" {
   compliance_record   = { reason = var.compliance_reason }
 
   origin_server                           = var.origin_server
-  origin_leaf_certificate_sha1fingerprint = var.origin_leaf_certificate_sha1fingerprint
-  origin_leaf_certificate_pem             = var.origin_leaf_certificate_pem
 }
 

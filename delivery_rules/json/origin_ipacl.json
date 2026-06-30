@@ -1,0 +1,15 @@
+{
+    "name": "Origin IPACL",
+    "children": [],
+    "behaviors": [
+        {
+            "name": "originIpAcl",
+            "options": {
+                "enable": true
+            }
+        }
+    ],
+    "criteria": [],
+    "criteriaMustSatisfy": "all",
+    "comments": ""
+}

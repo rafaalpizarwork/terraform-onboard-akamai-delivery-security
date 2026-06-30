@@ -69,17 +69,6 @@ variable "origin_server" {
   type        = string
   description = "Origin server hostname"
 }
-variable "origin_leaf_certificate_sha1fingerprint" {
-  type        = string
-  default     = null
-  description = "Leaf certificate to pin sha1 fingerprint"
-}
-variable "origin_leaf_certificate_pem" {
-  type        = string
-  default     = null
-  description = "Leaf certificate to pin pem format"
-}
-
 
 variable "enrollment_id" {
   type        = string
